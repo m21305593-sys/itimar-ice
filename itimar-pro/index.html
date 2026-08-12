@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ITIMAR ICE — Granizados Express</title>
+  <meta name="description" content="Granizados fríos de Mango Chamoy, Chicle y más. El frío que se te antoja. Juárez, Chiapas." />
+  <meta name="theme-color" content="#0a1628" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#home" class="logo">ITIMAR<span>ICE</span></a>
+      <div class="nav-links">
+        <a href="#sabores">Sabores</a>
+        <a href="#como">Cómo funciona</a>
+        <a href="#resenas">Reseñas</a>
+        <a href="#ubicacion">Ubicación</a>
+      </div>
+      <button class="nav-cta" onclick="openOrder()">PEDIR AHORA</button>
+      <button class="nav-burger" id="burger" aria-label="Menú">☰</button>
+    </div>
+  </nav>
+
+  <header id="home" class="hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow">GRANIZADOS EXPRESS</p>
+      <h1>EL FRÍO<br>QUE SE TE<br><span>ANTOJA</span></h1>
+      <p class="hero-sub">Mango Chamoy · Chicle · Chocolate</p>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="openOrder()">PEDIR AHORA</button>
+        <a href="#sabores" class="btn-secondary">VER SABORES</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-product mango-glow">
+        <div class="product-cup mango">
+          <div class="cup-ice"></div>
+          <div class="cup-liquid"></div>
+          <div class="cup-rim"></div>
+          <span class="cup-emoji">🥭</span>
+        </div>
+        <div class="float-tag">MANGO CHAMOY</div>
+      </div>
+    </div>
+  </header>
+
+  <section id="sabores" class="sabores">
+    <div class="section-head">
+      <p class="eyebrow">NUESTROS SABORES</p>
+      <h2>Elige tu antojo</h2>
+    </div>
+
+    <article class="flavor-block mango-block">
+      <div class="flavor-visual">
+        <img src="images/mango.png" alt="Mango Chamoy ITIMAR ICE" class="product-img" />
+      </div>
+      <div class="flavor-info">
+        <span class="flavor-num">01</span>
+        <h3>Mango Chamoy</h3>
+        <p>Granizado de mango natural con chamoy y Tajín en el borde. Dulce, ácido y con ese toque que engancha.</p>
+        <div class="price-row">
+          <span>100 ml <strong>$13</strong></span>
+          <span>200 ml <strong>$23</strong></span>
+        </div>
+        <div class="student-note">🎓 Estudiante: $10 / $20</div>
+        <button class="btn-primary" onclick="openOrder('mango')">ORDENAR</button>
+      </div>
+    </article>
+
+    <article class="flavor-block chicle-block reverse">
+      <div class="flavor-visual">
+        <img src="images/azul.png" alt="Chicle ITIMAR ICE" class="product-img" />
+      </div>
+      <div class="flavor-info">
+        <span class="flavor-num">02</span>
+        <h3>Chicle</h3>
+        <p>Granizado de chicle con gomitas de colores. Dulce, divertido y perfecto para cualquier momento.</p>
+        <div class="price-row">
+          <span>100 ml <strong>$13</strong></span>
+          <span>200 ml <strong>$23</strong></span>
+        </div>
+        <div class="student-note">🎓 Estudiante: $10 / $20</div>
+        <button class="btn-primary" onclick="openOrder('chicle')">ORDENAR</button>
+      </div>
+    </article>
+
+    <article class="flavor-block choco-block coming">
+      <div class="flavor-visual">
+        <img src="images/chocolate.png" alt="Chocolate ITIMAR ICE - Próximamente" class="product-img" />
+        <div class="soon-badge">PRÓXIMAMENTE</div>
+      </div>
+      <div class="flavor-info">
+        <span class="flavor-num">03</span>
+        <h3>Chocolate</h3>
+        <p>Granizado de chocolate con chorrito de chocolate líquido. Cremoso, frío y adictivo.</p>
+        <button class="btn-disabled" disabled>PRÓXIMAMENTE</button>
+      </div>
+    </article>
+  </section>
+
+  <section id="como" class="como">
+    <div class="section-head light">
+      <p class="eyebrow">SIMPLE</p>
+      <h2>Cómo pedir</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="step-num">1</span>
+        <h4>Elige tu sabor</h4>
+        <p>Mango Chamoy o Chicle</p>
+      </div>
+      <div class="step">
+        <span class="step-num">2</span>
+        <h4>Escoge tamaño</h4>
+        <p>100 ml o 200 ml</p>
+      </div>
+      <div class="step">
+        <span class="step-num">3</span>
+        <h4>Envía por WhatsApp</h4>
+        <p>Te confirmamos y preparas</p>
+      </div>
+      <div class="step">
+        <span class="step-num">4</span>
+        <h4>Recoge</h4>
+        <p>En tu jornada elegida</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="resenas" class="resenas">
+    <div class="section-head">
+      <p class="eyebrow">LO QUE DICEN</p>
+      <h2>Reseñas</h2>
+    </div>
+    <div class="reviews">
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <p>“El de mango chamoy está increíble. Se nota que es fresco.”</p>
+        <span class="reviewer">— Ana, estudiante</span>
+      </div>
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <p>“El chicle con gomitas es mi favorito. Perfecto para el calor.”</p>
+        <span class="reviewer">— Luis</span>
+      </div>
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <p>“Rápido, rico y a buen precio. Ya somos clientes fijos.”</p>
+        <span class="reviewer">— Familia R.</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="ubicacion" class="ubicacion">
+    <div class="ubi-content">
+      <p class="eyebrow">ENCUÉNTRANOS</p>
+      <h2>Juárez, Chiapas</h2>
+      <p class="ubi-address">Avenida Benito Juárez s/n<br>Colonia Centro<br>Juárez, Chiapas, C.P. 29510</p>
+      <a class="btn-primary" href="https://maps.app.goo.gl/1ewNwRKyv9EbAsc9A?g_st=aw" target="_blank" rel="noopener">CÓMO LLEGAR</a>
+    </div>
+  </section>
+
+  <section class="cta-final">
+    <h2>¿Listo para el frío?</h2>
+    <p>Pide ahora y recoge en minutos.</p>
+    <button class="btn-primary btn-lg" onclick="openOrder()">PEDIR POR WHATSAPP</button>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">ITIMAR<span>ICE</span></div>
+      <p>Granizados Express · Juárez, Chiapas</p>
+      <p class="footer-wa">WhatsApp: +52 1 917 374 8430</p>
+      <div class="footer-links">
+        <a href="#sabores">Sabores</a>
+        <a href="#ubicacion">Ubicación</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="order-modal" class="modal">
+    <div class="modal-backdrop" onclick="closeOrder()"></div>
+    <div class="modal-panel">
+      <button class="modal-close" onclick="closeOrder()">✕</button>
+      <h3>Hacer pedido</h3>
+
+      <div class="form-group">
+        <label>Sabor</label>
+        <div class="flavor-select" id="flavor-select">
+          <button type="button" class="flavor-opt selected" data-flavor="mango" onclick="selectFlavor(this)">🥭 Mango Chamoy</button>
+          <button type="button" class="flavor-opt" data-flavor="chicle" onclick="selectFlavor(this)">🍬 Chicle</button>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Tamaño</label>
+        <div class="size-select">
+          <button type="button" class="size-opt" data-size="100" data-ml="100" data-price="13" data-student="10" onclick="selectSize(this)">100 ml · $13</button>
+          <button type="button" class="size-opt selected" data-size="200" data-ml="200" data-price="23" data-student="20" onclick="selectSize(this)">200 ml · $23</button>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="check-label" for="is-student">
+          <input type="checkbox" id="is-student" onchange="updatePrice()" />
+          <span>🎓 Soy estudiante (precio especial)</span>
+        </label>
+      </div>
+
+      <div class="form-group">
+        <label>Cantidad</label>
+        <div class="qty-control">
+          <button type="button" onclick="changeQty(-1)">−</button>
+          <span id="qty-value">1</span>
+          <button type="button" onclick="changeQty(1)">+</button>
+        </div>
+        <p id="ml-warning" style="font-size:0.8rem;color:#f87171;margin-top:6px;display:none;"></p>
+      </div>
+
+      <div class="form-group">
+        <label>Día de recogida</label>
+        <div class="size-select">
+          <button type="button" class="size-opt selected" data-day="hoy" onclick="selectDay(this)">Hoy</button>
+          <button type="button" class="size-opt" data-day="manana" onclick="selectDay(this)">Mañana</button>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Hora en la que vas a pasar</label>
+        <div class="size-select" id="time-select">
+          <button type="button" class="size-opt" data-time="09:00" onclick="selectTime(this)">9:00 AM</button>
+          <button type="button" class="size-opt" data-time="09:30" onclick="selectTime(this)">9:30 AM</button>
+          <button type="button" class="size-opt" data-time="10:00" onclick="selectTime(this)">10:00 AM</button>
+          <button type="button" class="size-opt" data-time="13:00" onclick="selectTime(this)">1:00 PM</button>
+          <button type="button" class="size-opt" data-time="13:30" onclick="selectTime(this)">1:30 PM</button>
+          <button type="button" class="size-opt" data-time="14:00" onclick="selectTime(this)">2:00 PM</button>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="order-name">Tu nombre</label>
+        <input type="text" id="order-name" placeholder="¿Cómo te llamas?" maxlength="40" />
+      </div>
+
+      <div class="order-total">
+        Total: <strong id="order-total">$23 MXN</strong>
+      </div>
+
+      <p id="capacity-info" style="font-size:0.8rem;color:#8b9cb3;margin-bottom:12px;"></p>
+
+      <button class="btn-primary btn-block" id="send-wa" onclick="sendWhatsApp()">
+        ENVIAR PEDIDO POR WHATSAPP
+      </button>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
